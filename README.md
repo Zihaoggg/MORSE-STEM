@@ -1,7 +1,5 @@
 # MORSE-STEM
 
-Code and processed data for an automated STEM replay benchmark.
-
 ## Repository Structure
 
 ```text

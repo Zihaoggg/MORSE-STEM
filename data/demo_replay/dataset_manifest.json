@@ -1,0 +1,62 @@
+{
+  "dataset_name": "demo_replay",
+  "generator": "scripts/make_demo_replay_dataset.py",
+  "config": {
+    "train_samples": 6,
+    "test_samples": 4,
+    "size": 12,
+    "seed_offset": 0
+  },
+  "records": [
+    {
+      "sample_id": "train_000",
+      "split": "train",
+      "path": "train_000.json"
+    },
+    {
+      "sample_id": "train_001",
+      "split": "train",
+      "path": "train_001.json"
+    },
+    {
+      "sample_id": "train_002",
+      "split": "train",
+      "path": "train_002.json"
+    },
+    {
+      "sample_id": "train_003",
+      "split": "train",
+      "path": "train_003.json"
+    },
+    {
+      "sample_id": "train_004",
+      "split": "train",
+      "path": "train_004.json"
+    },
+    {
+      "sample_id": "train_005",
+      "split": "train",
+      "path": "train_005.json"
+    },
+    {
+      "sample_id": "test_000",
+      "split": "test",
+      "path": "test_000.json"
+    },
+    {
+      "sample_id": "test_001",
+      "split": "test",
+      "path": "test_001.json"
+    },
+    {
+      "sample_id": "test_002",
+      "split": "test",
+      "path": "test_002.json"
+    },
+    {
+      "sample_id": "test_003",
+      "split": "test",
+      "path": "test_003.json"
+    }
+  ]
+}

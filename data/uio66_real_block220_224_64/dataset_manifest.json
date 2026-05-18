@@ -1,0 +1,70 @@
+{
+  "num_samples": 5,
+  "files": [
+    {
+      "sample_id": "scan220",
+      "output_file": "scan220.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan221",
+      "output_file": "scan221.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan222",
+      "output_file": "scan222.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan223",
+      "output_file": "scan223.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan224",
+      "output_file": "scan224.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    }
+  ]
+}

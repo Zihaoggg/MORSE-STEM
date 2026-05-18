@@ -1,0 +1,212 @@
+{
+  "config": {
+    "dataset": "data/demo_replay_npz",
+    "split": "test",
+    "budget": 100.0,
+    "controllers": [
+      "raster_budgeted",
+      "random",
+      "myopic_scalar",
+      "safe_conformal",
+      "budgeted_hierarchical"
+    ]
+  },
+  "num_samples": 3,
+  "best_controller": "budgeted_hierarchical",
+  "baseline_controller": "myopic_scalar",
+  "improvement_vs_baseline_percent": 22.51128036487786,
+  "summary": {
+    "raster_budgeted": {
+      "reward": {
+        "mean": 7.283545508893514,
+        "stdev": 3.909459765480211
+      },
+      "hotspot_hits": {
+        "mean": 2.0,
+        "stdev": 3.4641016151377544
+      },
+      "budget_used": {
+        "mean": 100.0,
+        "stdev": 0.0
+      }
+    },
+    "random": {
+      "reward": {
+        "mean": 12.44313480890716,
+        "stdev": 2.15621427855807
+      },
+      "hotspot_hits": {
+        "mean": 6.333333333333333,
+        "stdev": 2.516611478423583
+      },
+      "budget_used": {
+        "mean": 98.66666666666667,
+        "stdev": 1.5275252316519468
+      }
+    },
+    "myopic_scalar": {
+      "reward": {
+        "mean": 15.124497180570415,
+        "stdev": 0.25308383413581276
+      },
+      "hotspot_hits": {
+        "mean": 20.333333333333332,
+        "stdev": 2.0816659994661326
+      },
+      "budget_used": {
+        "mean": 97.0,
+        "stdev": 0.0
+      }
+    },
+    "safe_conformal": {
+      "reward": {
+        "mean": 13.364171905583541,
+        "stdev": 0.5578690033108951
+      },
+      "hotspot_hits": {
+        "mean": 13.333333333333334,
+        "stdev": 1.1547005383792515
+      },
+      "budget_used": {
+        "mean": 100.0,
+        "stdev": 0.0
+      }
+    },
+    "budgeted_hierarchical": {
+      "reward": {
+        "mean": 18.52921514466667,
+        "stdev": 1.1247492552071507
+      },
+      "hotspot_hits": {
+        "mean": 12.0,
+        "stdev": 1.0
+      },
+      "budget_used": {
+        "mean": 99.33333333333333,
+        "stdev": 0.5773502691896257
+      }
+    }
+  },
+  "runs": [
+    {
+      "sample_id": "test_000",
+      "split": "test",
+      "controller": "raster_budgeted",
+      "reward": 4.208113051750403,
+      "hotspot_hits": 0,
+      "budget_used": 100.0
+    },
+    {
+      "sample_id": "test_000",
+      "split": "test",
+      "controller": "random",
+      "reward": 11.816910004852119,
+      "hotspot_hits": 6,
+      "budget_used": 100.0
+    },
+    {
+      "sample_id": "test_000",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 14.953598154632125,
+      "hotspot_hits": 21,
+      "budget_used": 97.0
+    },
+    {
+      "sample_id": "test_000",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 13.362038267916382,
+      "hotspot_hits": 14,
+      "budget_used": 100.0
+    },
+    {
+      "sample_id": "test_000",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 17.60580896318959,
+      "hotspot_hits": 11,
+      "budget_used": 99.0
+    },
+    {
+      "sample_id": "test_001",
+      "split": "test",
+      "controller": "raster_budgeted",
+      "reward": 5.959415819343062,
+      "hotspot_hits": 0,
+      "budget_used": 100.0
+    },
+    {
+      "sample_id": "test_001",
+      "split": "test",
+      "controller": "random",
+      "reward": 10.669349540672107,
+      "hotspot_hits": 4,
+      "budget_used": 99.0
+    },
+    {
+      "sample_id": "test_001",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 15.00465039717528,
+      "hotspot_hits": 18,
+      "budget_used": 97.0
+    },
+    {
+      "sample_id": "test_001",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 12.807372781248135,
+      "hotspot_hits": 12,
+      "budget_used": 100.0
+    },
+    {
+      "sample_id": "test_001",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 19.78183647081041,
+      "hotspot_hits": 12,
+      "budget_used": 99.0
+    },
+    {
+      "sample_id": "test_002",
+      "split": "test",
+      "controller": "raster_budgeted",
+      "reward": 11.683107655587078,
+      "hotspot_hits": 6,
+      "budget_used": 100.0
+    },
+    {
+      "sample_id": "test_002",
+      "split": "test",
+      "controller": "random",
+      "reward": 14.843144881197258,
+      "hotspot_hits": 9,
+      "budget_used": 97.0
+    },
+    {
+      "sample_id": "test_002",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 15.415242989903843,
+      "hotspot_hits": 22,
+      "budget_used": 97.0
+    },
+    {
+      "sample_id": "test_002",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 13.923104667586104,
+      "hotspot_hits": 14,
+      "budget_used": 100.0
+    },
+    {
+      "sample_id": "test_002",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 18.2,
+      "hotspot_hits": 13,
+      "budget_used": 100.0
+    }
+  ]
+}

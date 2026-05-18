@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local raw downloads and regenerated large outputs
+data/external/
+raw/
+downloads/
+
+# LaTeX/build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini

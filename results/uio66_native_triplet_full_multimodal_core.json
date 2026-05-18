@@ -1,0 +1,158 @@
+{
+  "config": {
+    "dataset": "tmp_native_triplet_full",
+    "split": "test",
+    "budget": 120.0,
+    "controllers": [
+      "myopic_scalar",
+      "budgeted_hierarchical"
+    ],
+    "reward_source": "multimodal_discovery",
+    "target_quantile": 0.95
+  },
+  "num_samples": 3,
+  "best_controller": "budgeted_hierarchical",
+  "baseline_controller": "myopic_scalar",
+  "improvement_vs_baseline_percent": 398.66789834362476,
+  "target_quantile": 0.95,
+  "summary": {
+    "myopic_scalar": {
+      "reward": {
+        "mean": 3.4519536164012923,
+        "stdev": 0.15943443750478534
+      },
+      "reward_per_cost": {
+        "mean": 0.02876628013667744,
+        "stdev": 0.0013286203125398779
+      },
+      "hotspot_hits": {
+        "mean": 20.666666666666668,
+        "stdev": 0.5773502691896257
+      },
+      "aligned_target_hits": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "aligned_target_mass_capture": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 120.0,
+        "stdev": 0.0
+      }
+    },
+    "budgeted_hierarchical": {
+      "reward": {
+        "mean": 17.213784550705075,
+        "stdev": 4.786783589961306
+      },
+      "reward_per_cost": {
+        "mean": 0.1454104886616085,
+        "stdev": 0.040148159125595814
+      },
+      "hotspot_hits": {
+        "mean": 18.666666666666668,
+        "stdev": 0.5773502691896257
+      },
+      "aligned_target_hits": {
+        "mean": 11.333333333333334,
+        "stdev": 3.7859388972001824
+      },
+      "aligned_target_mass_capture": {
+        "mean": 0.000461230566816084,
+        "stdev": 0.00016154629530948722
+      },
+      "budget_used": {
+        "mean": 118.33333333333333,
+        "stdev": 1.5275252316519468
+      }
+    }
+  },
+  "runs": [
+    {
+      "sample_id": "scan213",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.4105369466419795,
+      "reward_per_cost": 0.028421141222016496,
+      "hotspot_hits": 20,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.704183793190562,
+      "top_action_count": 26215
+    },
+    {
+      "sample_id": "scan213",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 20.128416013063326,
+      "reward_per_cost": 0.16773680010886105,
+      "hotspot_hits": 19,
+      "aligned_target_hits": 13,
+      "aligned_target_mass_capture": 0.0005468602950709426,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.704183793190562,
+      "top_action_count": 26215
+    },
+    {
+      "sample_id": "scan214",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.6280094149293887,
+      "reward_per_cost": 0.03023341179107824,
+      "hotspot_hits": 21,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7228480548057327,
+      "top_action_count": 26215
+    },
+    {
+      "sample_id": "scan214",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 11.68928432455939,
+      "reward_per_cost": 0.09906173156406263,
+      "hotspot_hits": 19,
+      "aligned_target_hits": 7,
+      "aligned_target_mass_capture": 0.0002748961299556321,
+      "budget_used": 118.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7228480548057327,
+      "top_action_count": 26215
+    },
+    {
+      "sample_id": "scan215",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.317314487632509,
+      "reward_per_cost": 0.027644287396937577,
+      "hotspot_hits": 21,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7398170663220992,
+      "top_action_count": 26215
+    },
+    {
+      "sample_id": "scan215",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 19.823653314492514,
+      "reward_per_cost": 0.16943293431190182,
+      "hotspot_hits": 18,
+      "aligned_target_hits": 14,
+      "aligned_target_mass_capture": 0.0005619352754216772,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7398170663220992,
+      "top_action_count": 26215
+    }
+  ]
+}

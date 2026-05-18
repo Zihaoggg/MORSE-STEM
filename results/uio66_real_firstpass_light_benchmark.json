@@ -1,0 +1,64 @@
+{
+  "config": {
+    "dataset": "data/uio66_real_firstpass",
+    "split": "test",
+    "budget": 120.0,
+    "controllers": [
+      "raster_budgeted",
+      "random"
+    ],
+    "reward_source": "science"
+  },
+  "num_samples": 1,
+  "best_controller": "raster_budgeted",
+  "baseline_controller": "raster_budgeted",
+  "improvement_vs_baseline_percent": 0.0,
+  "summary": {
+    "raster_budgeted": {
+      "reward": {
+        "mean": 3.41945800370308,
+        "stdev": 0.0
+      },
+      "hotspot_hits": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 120.0,
+        "stdev": 0.0
+      }
+    },
+    "random": {
+      "reward": {
+        "mean": 2.9277899343544855,
+        "stdev": 0.0
+      },
+      "hotspot_hits": {
+        "mean": 1.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 117.0,
+        "stdev": 0.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "sample_id": "scan213",
+      "split": "test",
+      "controller": "raster_budgeted",
+      "reward": 3.41945800370308,
+      "hotspot_hits": 0,
+      "budget_used": 120.0
+    },
+    {
+      "sample_id": "scan213",
+      "split": "test",
+      "controller": "random",
+      "reward": 2.9277899343544855,
+      "hotspot_hits": 1,
+      "budget_used": 117.0
+    }
+  ]
+}

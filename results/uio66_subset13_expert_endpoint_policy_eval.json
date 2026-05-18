@@ -1,0 +1,3239 @@
+{
+  "config": {
+    "zip_path": "data/external/uio66_4dstem.zip",
+    "datasets": [
+      "data/uio66_real_triplet_64",
+      "data/uio66_real_block220_229_64"
+    ],
+    "split": "test",
+    "budget": 120.0,
+    "seed_offset": 50000,
+    "top_fraction": 0.05,
+    "controllers": [
+      "myopic_scalar",
+      "safe_conformal",
+      "greedy_multimodal",
+      "budgeted_hierarchical"
+    ]
+  },
+  "num_samples": 13,
+  "sample_ids": [
+    "scan213",
+    "scan214",
+    "scan215",
+    "scan220",
+    "scan221",
+    "scan222",
+    "scan223",
+    "scan224",
+    "scan225",
+    "scan226",
+    "scan227",
+    "scan228",
+    "scan229"
+  ],
+  "endpoint_order": [
+    "total_intensity",
+    "dark_consensus"
+  ],
+  "per_scan": [
+    {
+      "sample_id": "scan213",
+      "source_file": "FOURD_240413_1515_15483_00213_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan213",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 18.295669769324157,
+            "endpoint_capture_per_cost": 0.15246391474436796,
+            "endpoint_top_hits": 19,
+            "endpoint_mass_capture": 0.10361390644820694,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.735426952650749,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan213",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 12.51057871307164,
+            "endpoint_capture_per_cost": 0.1069280231886465,
+            "endpoint_top_hits": 9,
+            "endpoint_mass_capture": 0.07085118767078721,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.735426952650749,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan213",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 14.462986645082974,
+            "endpoint_capture_per_cost": 0.12153770289985692,
+            "endpoint_top_hits": 13,
+            "endpoint_mass_capture": 0.08190826376402457,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.735426952650749,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan213",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 118.0,
+            "endpoint_capture": 13.211639012545538,
+            "endpoint_capture_per_cost": 0.11196304247919947,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.07482150399153942,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.735426952650749,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan213",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.2019198996870424,
+            "endpoint_capture_per_cost": 0.026682665830725354,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.03895715163184246,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.37086370920036976,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan213",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 6.303927759065742,
+            "endpoint_capture_per_cost": 0.05387972443645933,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.0766986924345323,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.37086370920036976,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan213",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 5.231485286038637,
+            "endpoint_capture_per_cost": 0.04396206122721544,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.06365048843597863,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.37086370920036976,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan213",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 118.0,
+            "endpoint_capture": 4.338343487947433,
+            "endpoint_capture_per_cost": 0.03676562277921553,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.05278380171455993,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.37086370920036976,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan214",
+      "source_file": "FOURD_240413_1517_15484_00214_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan214",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 17.46792643723178,
+            "endpoint_capture_per_cost": 0.14556605364359818,
+            "endpoint_top_hits": 20,
+            "endpoint_mass_capture": 0.10070834871544765,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7263956201759115,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan214",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 12.569018129599723,
+            "endpoint_capture_per_cost": 0.10742750538119421,
+            "endpoint_top_hits": 11,
+            "endpoint_mass_capture": 0.07246452893850805,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7263956201759115,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan214",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 117.0,
+            "endpoint_capture": 13.67121946443434,
+            "endpoint_capture_per_cost": 0.11684802961054992,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.0788190826276377,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7263956201759115,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan214",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 118.0,
+            "endpoint_capture": 13.422545323999293,
+            "endpoint_capture_per_cost": 0.11375038410168892,
+            "endpoint_top_hits": 14,
+            "endpoint_mass_capture": 0.07738539431085684,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.7263956201759115,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan214",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.591189060783864,
+            "endpoint_capture_per_cost": 0.029926575506532202,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.05229947252188812,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.2841743125094428,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan214",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 5.005312950127275,
+            "endpoint_capture_per_cost": 0.042780452565190384,
+            "endpoint_top_hits": 4,
+            "endpoint_mass_capture": 0.07289374707593183,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.2841743125094428,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan214",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 117.0,
+            "endpoint_capture": 4.23091529603429,
+            "endpoint_capture_per_cost": 0.036161669196874274,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.061615981370549994,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.2841743125094428,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan214",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 118.0,
+            "endpoint_capture": 3.480657074658687,
+            "endpoint_capture_per_cost": 0.02949709385303972,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.050689764853119046,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.2841743125094428,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan215",
+      "source_file": "FOURD_240413_1518_15485_00215_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan215",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 16.885679785914775,
+            "endpoint_capture_per_cost": 0.14071399821595645,
+            "endpoint_top_hits": 16,
+            "endpoint_mass_capture": 0.09677591913191569,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7371744664186444,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan215",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 12.02516154298022,
+            "endpoint_capture_per_cost": 0.10277915848701043,
+            "endpoint_top_hits": 10,
+            "endpoint_mass_capture": 0.06891911227657044,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7371744664186444,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan215",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 14.067407479929512,
+            "endpoint_capture_per_cost": 0.11821350823470178,
+            "endpoint_top_hits": 14,
+            "endpoint_mass_capture": 0.08062371819990141,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7371744664186444,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan215",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 14.288868220090077,
+            "endpoint_capture_per_cost": 0.11907390183408398,
+            "endpoint_top_hits": 14,
+            "endpoint_mass_capture": 0.08189296332076118,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.7371744664186444,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan215",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.877694574399293,
+            "endpoint_capture_per_cost": 0.03231412145332744,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.05280708343643069,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.3240724663551694,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan215",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 5.441052312988898,
+            "endpoint_capture_per_cost": 0.04650472062383673,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.07409714663215826,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.3240724663551694,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan215",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 4.121888701666638,
+            "endpoint_capture_per_cost": 0.03463772018207259,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.05613255928448422,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.3240724663551694,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan215",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.725586000118655,
+            "endpoint_capture_per_cost": 0.03104655000098879,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.050735643817007216,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.3240724663551694,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan220",
+      "source_file": "FOURD_240413_1524_15490_00220_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan220",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 17.741738225344783,
+            "endpoint_capture_per_cost": 0.14784781854453985,
+            "endpoint_top_hits": 19,
+            "endpoint_mass_capture": 0.10087508281777871,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7482964155607565,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan220",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 11.846734322144155,
+            "endpoint_capture_per_cost": 0.10125413950550559,
+            "endpoint_top_hits": 10,
+            "endpoint_mass_capture": 0.06735756613516877,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7482964155607565,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan220",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 13.328860915951081,
+            "endpoint_capture_per_cost": 0.1120072345878242,
+            "endpoint_top_hits": 11,
+            "endpoint_mass_capture": 0.07578456697340262,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.7482964155607565,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan220",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 117.0,
+            "endpoint_capture": 12.914454852979434,
+            "endpoint_capture_per_cost": 0.11037995600837124,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.0734283578245867,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.7482964155607565,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan220",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 2.8278704434569675,
+            "endpoint_capture_per_cost": 0.023565587028808063,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.03560628516765272,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.35056769320912085,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan220",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 5.351957715998955,
+            "endpoint_capture_per_cost": 0.04574322834187141,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.06738757536859484,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.35056769320912085,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan220",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 4.821183031425399,
+            "endpoint_capture_per_cost": 0.04051414312122184,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.060704484627141446,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.35056769320912085,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan220",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 117.0,
+            "endpoint_capture": 3.9674200485786497,
+            "endpoint_capture_per_cost": 0.03390957306477478,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.04995458330009724,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.35056769320912085,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan221",
+      "source_file": "FOURD_240413_1525_15491_00221_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan221",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 18.32212248608114,
+            "endpoint_capture_per_cost": 0.15268435405067615,
+            "endpoint_top_hits": 19,
+            "endpoint_mass_capture": 0.10165443053774662,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7584365413021252,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan221",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 16.66917720388919,
+            "endpoint_capture_per_cost": 0.14247160003324094,
+            "endpoint_top_hits": 14,
+            "endpoint_mass_capture": 0.09248359285237884,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7584365413021252,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan221",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 12.910643271056879,
+            "endpoint_capture_per_cost": 0.10849280059711662,
+            "endpoint_top_hits": 11,
+            "endpoint_mass_capture": 0.07163057067172722,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.7584365413021252,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan221",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 117.0,
+            "endpoint_capture": 14.283912542405915,
+            "endpoint_capture_per_cost": 0.12208472258466593,
+            "endpoint_top_hits": 14,
+            "endpoint_mass_capture": 0.07924971555300515,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.7584365413021252,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan221",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 2.5252474531046176,
+            "endpoint_capture_per_cost": 0.021043728775871812,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.03786311153993316,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.2875613522638496,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan221",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 4.168480516560192,
+            "endpoint_capture_per_cost": 0.03562803860307856,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.06250145606780579,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.2875613522638496,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan221",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 3.990341777194368,
+            "endpoint_capture_per_cost": 0.033532283841969476,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.05983047546750902,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.2875613522638496,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan221",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 117.0,
+            "endpoint_capture": 3.6291362720038136,
+            "endpoint_capture_per_cost": 0.03101825873507533,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.0544146243139701,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.2875613522638496,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan222",
+      "source_file": "FOURD_240413_1526_15492_00222_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan222",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 18.218157778757167,
+            "endpoint_capture_per_cost": 0.15181798148964307,
+            "endpoint_top_hits": 18,
+            "endpoint_mass_capture": 0.10203403630315942,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7573412989896025,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan222",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 11.991250836557139,
+            "endpoint_capture_per_cost": 0.10248932338937726,
+            "endpoint_top_hits": 10,
+            "endpoint_mass_capture": 0.06715913529984971,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7573412989896025,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan222",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 117.0,
+            "endpoint_capture": 14.480746943505878,
+            "endpoint_capture_per_cost": 0.12376706789321264,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.08110200149069846,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7573412989896025,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan222",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 13.94562786673849,
+            "endpoint_capture_per_cost": 0.11621356555615409,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.07810497182565396,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7573412989896025,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan222",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 8.755315887307123,
+            "endpoint_capture_per_cost": 0.07296096572755936,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.0643631554653719,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.6014408611474005,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan222",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 10.463890898697368,
+            "endpoint_capture_per_cost": 0.08943496494613135,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.07692344232398611,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.6014408611474005,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan222",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 117.0,
+            "endpoint_capture": 9.722973156877902,
+            "endpoint_capture_per_cost": 0.08310233467417011,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.0714767166526813,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.6014408611474005,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan222",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 9.543936065829216,
+            "endpoint_capture_per_cost": 0.0795328005485768,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.07016055715900267,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.6014408611474005,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan223",
+      "source_file": "FOURD_240413_1528_15493_00223_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan223",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 17.725944977008805,
+            "endpoint_capture_per_cost": 0.14771620814174005,
+            "endpoint_top_hits": 17,
+            "endpoint_mass_capture": 0.10096905460530002,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.746360377211441,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan223",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 11.102034136076693,
+            "endpoint_capture_per_cost": 0.09488918065022814,
+            "endpoint_top_hits": 7,
+            "endpoint_mass_capture": 0.06323848417499664,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.746360377211441,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan223",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 118.0,
+            "endpoint_capture": 13.752957680617255,
+            "endpoint_capture_per_cost": 0.1165504888187903,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.0783384545557215,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.746360377211441,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan223",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 117.0,
+            "endpoint_capture": 14.265544384693325,
+            "endpoint_capture_per_cost": 0.12192772978370363,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.08125820833928203,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.746360377211441,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan223",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 2.7238113070257617,
+            "endpoint_capture_per_cost": 0.022698427558548014,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.042400783455546286,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.28024532744615716,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan223",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 3.982785103165666,
+            "endpoint_capture_per_cost": 0.03404089831765526,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.061998864706124736,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.28024532744615716,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan223",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 118.0,
+            "endpoint_capture": 3.9008153715431777,
+            "endpoint_capture_per_cost": 0.03305775738595913,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.060722865582591656,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.28024532744615716,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan223",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 117.0,
+            "endpoint_capture": 3.1312677177163497,
+            "endpoint_capture_per_cost": 0.02676297194629359,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.04874353964893717,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.28024532744615716,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan224",
+      "source_file": "FOURD_240413_1529_15494_00224_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan224",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 17.425124114292778,
+            "endpoint_capture_per_cost": 0.1452093676191065,
+            "endpoint_top_hits": 18,
+            "endpoint_mass_capture": 0.10198564603416393,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7181452790458203,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan224",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 12.133259556416311,
+            "endpoint_capture_per_cost": 0.10370307313176334,
+            "endpoint_top_hits": 10,
+            "endpoint_mass_capture": 0.07101345770882235,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7181452790458203,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan224",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 117.0,
+            "endpoint_capture": 13.899263767848653,
+            "endpoint_capture_per_cost": 0.11879712622092867,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.0813495149570029,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.7181452790458203,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan224",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 13.708458216135655,
+            "endpoint_capture_per_cost": 0.11423715180113046,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.08023276954212269,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.7181452790458203,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan224",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 2.6072147126446508,
+            "endpoint_capture_per_cost": 0.021726789272038756,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.03923062925145077,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.2905772835990102,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan224",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 4.090567454754902,
+            "endpoint_capture_per_cost": 0.03496211499790515,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.061550563698208216,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.2905772835990102,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan224",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 117.0,
+            "endpoint_capture": 3.6557207187795107,
+            "endpoint_capture_per_cost": 0.031245476228884708,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.05500744663250639,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.2905772835990102,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan224",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.0959959152836656,
+            "endpoint_capture_per_cost": 0.025799965960697214,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.046585295536821225,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.2905772835990102,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan225",
+      "source_file": "FOURD_240413_1531_15495_00225_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan225",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 18.103526199331498,
+            "endpoint_capture_per_cost": 0.1508627183277625,
+            "endpoint_top_hits": 20,
+            "endpoint_mass_capture": 0.10338964412379863,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7411256532178316,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan225",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 11.1270498877956,
+            "endpoint_capture_per_cost": 0.0951029904939795,
+            "endpoint_top_hits": 8,
+            "endpoint_mass_capture": 0.06354683145040671,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7411256532178316,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan225",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 120.0,
+            "endpoint_capture": 13.443654567424637,
+            "endpoint_capture_per_cost": 0.11203045472853865,
+            "endpoint_top_hits": 13,
+            "endpoint_mass_capture": 0.07677701272919078,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.7411256532178316,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan225",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 15.374276164022413,
+            "endpoint_capture_per_cost": 0.1281189680335201,
+            "endpoint_top_hits": 15,
+            "endpoint_mass_capture": 0.0878028359645191,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7411256532178316,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan225",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.7404187606804404,
+            "endpoint_capture_per_cost": 0.03117015633900367,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.0449974635723867,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.36709702764275787,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan225",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 5.8184981744191475,
+            "endpoint_capture_per_cost": 0.04973075362751408,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.0699968844134969,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.36709702764275787,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan225",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 120.0,
+            "endpoint_capture": 4.709370195329738,
+            "endpoint_capture_per_cost": 0.03924475162774781,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.056654007845550386,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.36709702764275787,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan225",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 4.482228555871023,
+            "endpoint_capture_per_cost": 0.03735190463225853,
+            "endpoint_top_hits": 3,
+            "endpoint_mass_capture": 0.053921480205929524,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.36709702764275787,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan226",
+      "source_file": "FOURD_240413_1533_15496_00226_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan226",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 18.79436349819939,
+            "endpoint_capture_per_cost": 0.15661969581832827,
+            "endpoint_top_hits": 18,
+            "endpoint_mass_capture": 0.10330018194011455,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7607790663098442,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan226",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 15.232811312650792,
+            "endpoint_capture_per_cost": 0.13019496848419482,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.08372468587228385,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7607790663098442,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan226",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 120.0,
+            "endpoint_capture": 14.074437506194903,
+            "endpoint_capture_per_cost": 0.11728697921829086,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.07735787142959094,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.7607790663098442,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan226",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 119.0,
+            "endpoint_capture": 14.567780090527682,
+            "endpoint_capture_per_cost": 0.12241832008846791,
+            "endpoint_top_hits": 13,
+            "endpoint_mass_capture": 0.08006944922392618,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.7607790663098442,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan226",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 2.896283107690464,
+            "endpoint_capture_per_cost": 0.0241356925640872,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.04464938199805939,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.28115305020468573,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan226",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 4.745192717668676,
+            "endpoint_capture_per_cost": 0.04055720271511689,
+            "endpoint_top_hits": 4,
+            "endpoint_mass_capture": 0.07315235231770774,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.28115305020468573,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan226",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.977982912911766,
+            "endpoint_capture_per_cost": 0.03314985760759805,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.06132497137062774,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.28115305020468573,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan226",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 119.0,
+            "endpoint_capture": 3.2097779073361172,
+            "endpoint_capture_per_cost": 0.026972923591059808,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.049482248310961215,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.28115305020468573,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan227",
+      "source_file": "FOURD_240413_1534_15497_00227_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan227",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 17.50699507696147,
+            "endpoint_capture_per_cost": 0.14589162564134558,
+            "endpoint_top_hits": 19,
+            "endpoint_mass_capture": 0.09978172561608212,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7425336511497534,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan227",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 12.40353337072353,
+            "endpoint_capture_per_cost": 0.10601310573267975,
+            "endpoint_top_hits": 10,
+            "endpoint_mass_capture": 0.07069436862389639,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7425336511497534,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan227",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 13.888328036393139,
+            "endpoint_capture_per_cost": 0.11670863896128689,
+            "endpoint_top_hits": 13,
+            "endpoint_mass_capture": 0.07915700731630305,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7425336511497534,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan227",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 118.0,
+            "endpoint_capture": 14.24647909266533,
+            "endpoint_capture_per_cost": 0.12073287366665535,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.08119830168286687,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.7425336511497534,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan227",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.805157104498921,
+            "endpoint_capture_per_cost": 0.031709642537491006,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.05544485851232189,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.3027729938569077,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan227",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 5.420645809588584,
+            "endpoint_capture_per_cost": 0.046330306064859696,
+            "endpoint_top_hits": 4,
+            "endpoint_mass_capture": 0.07898410806815476,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.3027729938569077,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan227",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 119.0,
+            "endpoint_capture": 4.6168698006966356,
+            "endpoint_capture_per_cost": 0.03879722521593811,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.06727230593627367,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.3027729938569077,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan227",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 118.0,
+            "endpoint_capture": 4.486920575244271,
+            "endpoint_capture_per_cost": 0.038024750637663314,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.06537881869747518,
+            "unique_expensive_locations": 20,
+            "endpoint_threshold": 0.3027729938569077,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan228",
+      "source_file": "FOURD_240413_1537_15498_00228_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan228",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 18.220705817479956,
+            "endpoint_capture_per_cost": 0.1518392151456663,
+            "endpoint_top_hits": 20,
+            "endpoint_mass_capture": 0.10401176767463907,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7457494715559199,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan228",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 12.56310694482735,
+            "endpoint_capture_per_cost": 0.1073769824344218,
+            "endpoint_top_hits": 11,
+            "endpoint_mass_capture": 0.07171571584035123,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.7457494715559199,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan228",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 117.0,
+            "endpoint_capture": 12.9919890941396,
+            "endpoint_capture_per_cost": 0.11104264183025299,
+            "endpoint_top_hits": 8,
+            "endpoint_mass_capture": 0.07416396295662211,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.7457494715559199,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan228",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 14.389731335967864,
+            "endpoint_capture_per_cost": 0.1199144277997322,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.08214288774594611,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.7457494715559199,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan228",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.116666711717652,
+            "endpoint_capture_per_cost": 0.025972222597647098,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.037043326903645646,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.3791670137150062,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan228",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 117.0,
+            "endpoint_capture": 5.009423421280104,
+            "endpoint_capture_per_cost": 0.04281558479726585,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.059539798944683836,
+            "unique_expensive_locations": 23,
+            "endpoint_threshold": 0.3791670137150062,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan228",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 117.0,
+            "endpoint_capture": 5.482062236103043,
+            "endpoint_capture_per_cost": 0.04685523278720549,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.06515737558802942,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.3791670137150062,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan228",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.616545348554515,
+            "endpoint_capture_per_cost": 0.03013787790462096,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.04298466406583824,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.3791670137150062,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "scan229",
+      "source_file": "FOURD_240413_1537_15499_00229_centered.h5",
+      "endpoints": {
+        "total_intensity": {
+          "myopic_scalar": {
+            "sample_id": "scan229",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 18.366956010459702,
+            "endpoint_capture_per_cost": 0.15305796675383085,
+            "endpoint_top_hits": 19,
+            "endpoint_mass_capture": 0.10643665607714123,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.7364225038295502,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan229",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 118.0,
+            "endpoint_capture": 11.615760726608801,
+            "endpoint_capture_per_cost": 0.09843865022549832,
+            "endpoint_top_hits": 10,
+            "endpoint_mass_capture": 0.06731342574285835,
+            "unique_expensive_locations": 18,
+            "endpoint_threshold": 0.7364225038295502,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan229",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 120.0,
+            "endpoint_capture": 14.451531046434269,
+            "endpoint_capture_per_cost": 0.12042942538695224,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.08374673728741372,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.7364225038295502,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan229",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 119.0,
+            "endpoint_capture": 12.801389469123768,
+            "endpoint_capture_per_cost": 0.10757470142120813,
+            "endpoint_top_hits": 12,
+            "endpoint_mass_capture": 0.07418415373014013,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.7364225038295502,
+            "endpoint_top_count": 205
+          }
+        },
+        "dark_consensus": {
+          "myopic_scalar": {
+            "sample_id": "scan229",
+            "split": "test",
+            "controller": "myopic_scalar",
+            "budget_used": 120.0,
+            "endpoint_capture": 3.630307281049588,
+            "endpoint_capture_per_cost": 0.030252560675413234,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.04742783021262318,
+            "unique_expensive_locations": 21,
+            "endpoint_threshold": 0.3405521763089059,
+            "endpoint_top_count": 205
+          },
+          "safe_conformal": {
+            "sample_id": "scan229",
+            "split": "test",
+            "controller": "safe_conformal",
+            "budget_used": 118.0,
+            "endpoint_capture": 3.5850436113833686,
+            "endpoint_capture_per_cost": 0.03038172552019804,
+            "endpoint_top_hits": 0,
+            "endpoint_mass_capture": 0.046836486980898435,
+            "unique_expensive_locations": 18,
+            "endpoint_threshold": 0.3405521763089059,
+            "endpoint_top_count": 205
+          },
+          "greedy_multimodal": {
+            "sample_id": "scan229",
+            "split": "test",
+            "controller": "greedy_multimodal",
+            "budget_used": 120.0,
+            "endpoint_capture": 4.946043806041076,
+            "endpoint_capture_per_cost": 0.04121703171700897,
+            "endpoint_top_hits": 2,
+            "endpoint_mass_capture": 0.06461715433336301,
+            "unique_expensive_locations": 22,
+            "endpoint_threshold": 0.3405521763089059,
+            "endpoint_top_count": 205
+          },
+          "budgeted_hierarchical": {
+            "sample_id": "scan229",
+            "split": "test",
+            "controller": "budgeted_hierarchical",
+            "budget_used": 119.0,
+            "endpoint_capture": 2.8744238467747962,
+            "endpoint_capture_per_cost": 0.02415482224180501,
+            "endpoint_top_hits": 1,
+            "endpoint_mass_capture": 0.03755265756030861,
+            "unique_expensive_locations": 19,
+            "endpoint_threshold": 0.3405521763089059,
+            "endpoint_top_count": 205
+          }
+        }
+      }
+    }
+  ],
+  "endpoints": {
+    "total_intensity": {
+      "summary": {
+        "myopic_scalar": {
+          "endpoint_capture": {
+            "mean": 17.928839244337492,
+            "stdev": 0.5194707483310655
+          },
+          "endpoint_capture_per_cost": {
+            "mean": 0.14940699370281244,
+            "stdev": 0.0043289229027588805
+          },
+          "endpoint_top_hits": {
+            "mean": 18.615384615384617,
+            "stdev": 1.1929278784054478
+          },
+          "endpoint_mass_capture": {
+            "mean": 0.10196433846349959,
+            "stdev": 0.0023500011801531233
+          },
+          "unique_expensive_locations": {
+            "mean": 21.0,
+            "stdev": 0.0
+          },
+          "budget_used": {
+            "mean": 120.0,
+            "stdev": 0.0
+          }
+        },
+        "safe_conformal": {
+          "endpoint_capture": {
+            "mean": 12.599190514103165,
+            "stdev": 1.5918356178630002
+          },
+          "endpoint_capture_per_cost": {
+            "mean": 0.10762066931828773,
+            "stdev": 0.013650674070230726
+          },
+          "endpoint_top_hits": {
+            "mean": 10.153846153846153,
+            "stdev": 1.7246329970051526
+          },
+          "endpoint_mass_capture": {
+            "mean": 0.07157554558360604,
+            "stdev": 0.008081152335783328
+          },
+          "unique_expensive_locations": {
+            "mean": 22.615384615384617,
+            "stdev": 1.3867504905630728
+          },
+          "budget_used": {
+            "mean": 117.07692307692308,
+            "stdev": 0.2773500981126146
+          }
+        },
+        "greedy_multimodal": {
+          "endpoint_capture": {
+            "mean": 13.801848186077933,
+            "stdev": 0.5246810427829709
+          },
+          "endpoint_capture_per_cost": {
+            "mean": 0.11643939222986943,
+            "stdev": 0.004440726041004226
+          },
+          "endpoint_top_hits": {
+            "mean": 11.923076923076923,
+            "stdev": 1.4411533842457842
+          },
+          "endpoint_mass_capture": {
+            "mean": 0.0785199049968644,
+            "stdev": 0.003375601856296698
+          },
+          "unique_expensive_locations": {
+            "mean": 21.307692307692307,
+            "stdev": 0.7510676161988108
+          },
+          "budget_used": {
+            "mean": 118.53846153846153,
+            "stdev": 1.1982893790305562
+          }
+        },
+        "budgeted_hierarchical": {
+          "endpoint_capture": {
+            "mean": 13.95543896706883,
+            "stdev": 0.7240164657152676
+          },
+          "endpoint_capture_per_cost": {
+            "mean": 0.1175684419352755,
+            "stdev": 0.005791511172202342
+          },
+          "endpoint_top_hits": {
+            "mean": 12.76923076923077,
+            "stdev": 1.0919284281983377
+          },
+          "endpoint_mass_capture": {
+            "mean": 0.0793670394657851,
+            "stdev": 0.0038917308777027134
+          },
+          "unique_expensive_locations": {
+            "mean": 19.692307692307693,
+            "stdev": 0.7510676161988108
+          },
+          "budget_used": {
+            "mean": 118.6923076923077,
+            "stdev": 1.2506408613597126
+          }
+        }
+      },
+      "best_controller": "myopic_scalar",
+      "runs": [
+        {
+          "sample_id": "scan213",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 18.295669769324157,
+          "endpoint_capture_per_cost": 0.15246391474436796,
+          "endpoint_top_hits": 19,
+          "endpoint_mass_capture": 0.10361390644820694,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.735426952650749,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan213",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 12.51057871307164,
+          "endpoint_capture_per_cost": 0.1069280231886465,
+          "endpoint_top_hits": 9,
+          "endpoint_mass_capture": 0.07085118767078721,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.735426952650749,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan213",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 14.462986645082974,
+          "endpoint_capture_per_cost": 0.12153770289985692,
+          "endpoint_top_hits": 13,
+          "endpoint_mass_capture": 0.08190826376402457,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.735426952650749,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan213",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 118.0,
+          "endpoint_capture": 13.211639012545538,
+          "endpoint_capture_per_cost": 0.11196304247919947,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.07482150399153942,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.735426952650749,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan214",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 17.46792643723178,
+          "endpoint_capture_per_cost": 0.14556605364359818,
+          "endpoint_top_hits": 20,
+          "endpoint_mass_capture": 0.10070834871544765,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7263956201759115,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan214",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 12.569018129599723,
+          "endpoint_capture_per_cost": 0.10742750538119421,
+          "endpoint_top_hits": 11,
+          "endpoint_mass_capture": 0.07246452893850805,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7263956201759115,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan214",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 117.0,
+          "endpoint_capture": 13.67121946443434,
+          "endpoint_capture_per_cost": 0.11684802961054992,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.0788190826276377,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7263956201759115,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan214",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 118.0,
+          "endpoint_capture": 13.422545323999293,
+          "endpoint_capture_per_cost": 0.11375038410168892,
+          "endpoint_top_hits": 14,
+          "endpoint_mass_capture": 0.07738539431085684,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.7263956201759115,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan215",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 16.885679785914775,
+          "endpoint_capture_per_cost": 0.14071399821595645,
+          "endpoint_top_hits": 16,
+          "endpoint_mass_capture": 0.09677591913191569,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7371744664186444,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan215",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 12.02516154298022,
+          "endpoint_capture_per_cost": 0.10277915848701043,
+          "endpoint_top_hits": 10,
+          "endpoint_mass_capture": 0.06891911227657044,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7371744664186444,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan215",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 14.067407479929512,
+          "endpoint_capture_per_cost": 0.11821350823470178,
+          "endpoint_top_hits": 14,
+          "endpoint_mass_capture": 0.08062371819990141,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7371744664186444,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan215",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 14.288868220090077,
+          "endpoint_capture_per_cost": 0.11907390183408398,
+          "endpoint_top_hits": 14,
+          "endpoint_mass_capture": 0.08189296332076118,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.7371744664186444,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan220",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 17.741738225344783,
+          "endpoint_capture_per_cost": 0.14784781854453985,
+          "endpoint_top_hits": 19,
+          "endpoint_mass_capture": 0.10087508281777871,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7482964155607565,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan220",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 11.846734322144155,
+          "endpoint_capture_per_cost": 0.10125413950550559,
+          "endpoint_top_hits": 10,
+          "endpoint_mass_capture": 0.06735756613516877,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7482964155607565,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan220",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 13.328860915951081,
+          "endpoint_capture_per_cost": 0.1120072345878242,
+          "endpoint_top_hits": 11,
+          "endpoint_mass_capture": 0.07578456697340262,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.7482964155607565,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan220",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 117.0,
+          "endpoint_capture": 12.914454852979434,
+          "endpoint_capture_per_cost": 0.11037995600837124,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.0734283578245867,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.7482964155607565,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan221",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 18.32212248608114,
+          "endpoint_capture_per_cost": 0.15268435405067615,
+          "endpoint_top_hits": 19,
+          "endpoint_mass_capture": 0.10165443053774662,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7584365413021252,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan221",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 16.66917720388919,
+          "endpoint_capture_per_cost": 0.14247160003324094,
+          "endpoint_top_hits": 14,
+          "endpoint_mass_capture": 0.09248359285237884,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7584365413021252,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan221",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 12.910643271056879,
+          "endpoint_capture_per_cost": 0.10849280059711662,
+          "endpoint_top_hits": 11,
+          "endpoint_mass_capture": 0.07163057067172722,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.7584365413021252,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan221",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 117.0,
+          "endpoint_capture": 14.283912542405915,
+          "endpoint_capture_per_cost": 0.12208472258466593,
+          "endpoint_top_hits": 14,
+          "endpoint_mass_capture": 0.07924971555300515,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.7584365413021252,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan222",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 18.218157778757167,
+          "endpoint_capture_per_cost": 0.15181798148964307,
+          "endpoint_top_hits": 18,
+          "endpoint_mass_capture": 0.10203403630315942,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7573412989896025,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan222",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 11.991250836557139,
+          "endpoint_capture_per_cost": 0.10248932338937726,
+          "endpoint_top_hits": 10,
+          "endpoint_mass_capture": 0.06715913529984971,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7573412989896025,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan222",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 117.0,
+          "endpoint_capture": 14.480746943505878,
+          "endpoint_capture_per_cost": 0.12376706789321264,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.08110200149069846,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7573412989896025,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan222",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 13.94562786673849,
+          "endpoint_capture_per_cost": 0.11621356555615409,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.07810497182565396,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7573412989896025,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan223",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 17.725944977008805,
+          "endpoint_capture_per_cost": 0.14771620814174005,
+          "endpoint_top_hits": 17,
+          "endpoint_mass_capture": 0.10096905460530002,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.746360377211441,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan223",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 11.102034136076693,
+          "endpoint_capture_per_cost": 0.09488918065022814,
+          "endpoint_top_hits": 7,
+          "endpoint_mass_capture": 0.06323848417499664,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.746360377211441,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan223",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 118.0,
+          "endpoint_capture": 13.752957680617255,
+          "endpoint_capture_per_cost": 0.1165504888187903,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.0783384545557215,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.746360377211441,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan223",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 117.0,
+          "endpoint_capture": 14.265544384693325,
+          "endpoint_capture_per_cost": 0.12192772978370363,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.08125820833928203,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.746360377211441,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan224",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 17.425124114292778,
+          "endpoint_capture_per_cost": 0.1452093676191065,
+          "endpoint_top_hits": 18,
+          "endpoint_mass_capture": 0.10198564603416393,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7181452790458203,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan224",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 12.133259556416311,
+          "endpoint_capture_per_cost": 0.10370307313176334,
+          "endpoint_top_hits": 10,
+          "endpoint_mass_capture": 0.07101345770882235,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7181452790458203,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan224",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 117.0,
+          "endpoint_capture": 13.899263767848653,
+          "endpoint_capture_per_cost": 0.11879712622092867,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.0813495149570029,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.7181452790458203,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan224",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 13.708458216135655,
+          "endpoint_capture_per_cost": 0.11423715180113046,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.08023276954212269,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.7181452790458203,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan225",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 18.103526199331498,
+          "endpoint_capture_per_cost": 0.1508627183277625,
+          "endpoint_top_hits": 20,
+          "endpoint_mass_capture": 0.10338964412379863,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7411256532178316,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan225",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 11.1270498877956,
+          "endpoint_capture_per_cost": 0.0951029904939795,
+          "endpoint_top_hits": 8,
+          "endpoint_mass_capture": 0.06354683145040671,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7411256532178316,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan225",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 120.0,
+          "endpoint_capture": 13.443654567424637,
+          "endpoint_capture_per_cost": 0.11203045472853865,
+          "endpoint_top_hits": 13,
+          "endpoint_mass_capture": 0.07677701272919078,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.7411256532178316,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan225",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 15.374276164022413,
+          "endpoint_capture_per_cost": 0.1281189680335201,
+          "endpoint_top_hits": 15,
+          "endpoint_mass_capture": 0.0878028359645191,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7411256532178316,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan226",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 18.79436349819939,
+          "endpoint_capture_per_cost": 0.15661969581832827,
+          "endpoint_top_hits": 18,
+          "endpoint_mass_capture": 0.10330018194011455,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7607790663098442,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan226",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 15.232811312650792,
+          "endpoint_capture_per_cost": 0.13019496848419482,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.08372468587228385,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7607790663098442,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan226",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 120.0,
+          "endpoint_capture": 14.074437506194903,
+          "endpoint_capture_per_cost": 0.11728697921829086,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.07735787142959094,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.7607790663098442,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan226",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 119.0,
+          "endpoint_capture": 14.567780090527682,
+          "endpoint_capture_per_cost": 0.12241832008846791,
+          "endpoint_top_hits": 13,
+          "endpoint_mass_capture": 0.08006944922392618,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.7607790663098442,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan227",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 17.50699507696147,
+          "endpoint_capture_per_cost": 0.14589162564134558,
+          "endpoint_top_hits": 19,
+          "endpoint_mass_capture": 0.09978172561608212,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7425336511497534,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan227",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 12.40353337072353,
+          "endpoint_capture_per_cost": 0.10601310573267975,
+          "endpoint_top_hits": 10,
+          "endpoint_mass_capture": 0.07069436862389639,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7425336511497534,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan227",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 13.888328036393139,
+          "endpoint_capture_per_cost": 0.11670863896128689,
+          "endpoint_top_hits": 13,
+          "endpoint_mass_capture": 0.07915700731630305,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7425336511497534,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan227",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 118.0,
+          "endpoint_capture": 14.24647909266533,
+          "endpoint_capture_per_cost": 0.12073287366665535,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.08119830168286687,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.7425336511497534,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan228",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 18.220705817479956,
+          "endpoint_capture_per_cost": 0.1518392151456663,
+          "endpoint_top_hits": 20,
+          "endpoint_mass_capture": 0.10401176767463907,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7457494715559199,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan228",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 12.56310694482735,
+          "endpoint_capture_per_cost": 0.1073769824344218,
+          "endpoint_top_hits": 11,
+          "endpoint_mass_capture": 0.07171571584035123,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.7457494715559199,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan228",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 117.0,
+          "endpoint_capture": 12.9919890941396,
+          "endpoint_capture_per_cost": 0.11104264183025299,
+          "endpoint_top_hits": 8,
+          "endpoint_mass_capture": 0.07416396295662211,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.7457494715559199,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan228",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 14.389731335967864,
+          "endpoint_capture_per_cost": 0.1199144277997322,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.08214288774594611,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.7457494715559199,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan229",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 18.366956010459702,
+          "endpoint_capture_per_cost": 0.15305796675383085,
+          "endpoint_top_hits": 19,
+          "endpoint_mass_capture": 0.10643665607714123,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.7364225038295502,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan229",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 118.0,
+          "endpoint_capture": 11.615760726608801,
+          "endpoint_capture_per_cost": 0.09843865022549832,
+          "endpoint_top_hits": 10,
+          "endpoint_mass_capture": 0.06731342574285835,
+          "unique_expensive_locations": 18,
+          "endpoint_threshold": 0.7364225038295502,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan229",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 120.0,
+          "endpoint_capture": 14.451531046434269,
+          "endpoint_capture_per_cost": 0.12042942538695224,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.08374673728741372,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.7364225038295502,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan229",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 119.0,
+          "endpoint_capture": 12.801389469123768,
+          "endpoint_capture_per_cost": 0.10757470142120813,
+          "endpoint_top_hits": 12,
+          "endpoint_mass_capture": 0.07418415373014013,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.7364225038295502,
+          "endpoint_top_count": 205
+        }
+      ],
+      "pairwise_hierarchical_vs_myopic": {
+        "target": "budgeted_hierarchical",
+        "reference": "myopic_scalar",
+        "metric": "endpoint_capture_per_cost",
+        "num_samples": 13,
+        "target_mean": 0.1175684419352755,
+        "reference_mean": 0.14940699370281244,
+        "mean_delta": -0.03183855176753694,
+        "median_delta": -0.03181566954190926,
+        "bootstrap_ci95_mean_delta": [
+          -0.03559821430669903,
+          -0.028158848361569642
+        ],
+        "wins": 0,
+        "losses": 13,
+        "ties": 0,
+        "win_rate": 0.0,
+        "win_rate_ci95": [
+          0.0,
+          0.22809537235419838
+        ],
+        "sign_test_pvalue_two_sided": 0.000244140625
+      },
+      "pairwise_hierarchical_vs_greedy": {
+        "target": "budgeted_hierarchical",
+        "reference": "greedy_multimodal",
+        "metric": "endpoint_capture_per_cost",
+        "num_samples": 13,
+        "target_mean": 0.1175684419352755,
+        "reference_mean": 0.11643939222986943,
+        "mean_delta": 0.0011290497054060567,
+        "median_delta": 0.0008603935993821976,
+        "bootstrap_ci95_mean_delta": [
+          -0.0034136216146247586,
+          0.005739770720522573
+        ],
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "win_rate": 0.5384615384615384,
+        "win_rate_ci95": [
+          0.29143795714506004,
+          0.7679393219046169
+        ],
+        "sign_test_pvalue_two_sided": 1.0
+      },
+      "pairwise_greedy_vs_myopic": {
+        "target": "greedy_multimodal",
+        "reference": "myopic_scalar",
+        "metric": "endpoint_capture_per_cost",
+        "num_samples": 13,
+        "target_mean": 0.11643939222986943,
+        "reference_mean": 0.14940699370281244,
+        "mean_delta": -0.032967601472943,
+        "median_delta": -0.03116571932294976,
+        "bootstrap_ci95_mean_delta": [
+          -0.036343962513063675,
+          -0.02974004501689084
+        ],
+        "wins": 0,
+        "losses": 13,
+        "ties": 0,
+        "win_rate": 0.0,
+        "win_rate_ci95": [
+          0.0,
+          0.22809537235419838
+        ],
+        "sign_test_pvalue_two_sided": 0.000244140625
+      },
+      "endpoint_index": 0
+    },
+    "dark_consensus": {
+      "summary": {
+        "myopic_scalar": {
+          "endpoint_capture": {
+            "mean": 3.6383920233881835,
+            "stdev": 1.609605037666731
+          },
+          "endpoint_capture_per_cost": {
+            "mean": 0.030319933528234862,
+            "stdev": 0.013413375313889427
+          },
+          "endpoint_top_hits": {
+            "mean": 0.38461538461538464,
+            "stdev": 0.6504436355879909
+          },
+          "endpoint_mass_capture": {
+            "mean": 0.04562234874378099,
+            "stdev": 0.008555140555913361
+          },
+          "unique_expensive_locations": {
+            "mean": 21.0,
+            "stdev": 0.0
+          },
+          "budget_used": {
+            "mean": 120.0,
+            "stdev": 0.0
+          }
+        },
+        "safe_conformal": {
+          "endpoint_capture": {
+            "mean": 5.337444495822991,
+            "stdev": 1.7286720423802806
+          },
+          "endpoint_capture_per_cost": {
+            "mean": 0.045599208889006364,
+            "stdev": 0.014797070172167186
+          },
+          "endpoint_top_hits": {
+            "mean": 1.6923076923076923,
+            "stdev": 1.5483655567842813
+          },
+          "endpoint_mass_capture": {
+            "mean": 0.06788931684863721,
+            "stdev": 0.009106462313254444
+          },
+          "unique_expensive_locations": {
+            "mean": 22.615384615384617,
+            "stdev": 1.3867504905630728
+          },
+          "budget_used": {
+            "mean": 117.07692307692308,
+            "stdev": 0.2773500981126146
+          }
+        },
+        "greedy_multimodal": {
+          "endpoint_capture": {
+            "mean": 4.8775117146647835,
+            "stdev": 1.5573838953489636
+          },
+          "endpoint_capture_per_cost": {
+            "mean": 0.04119058037029739,
+            "stdev": 0.013425466366715986
+          },
+          "endpoint_top_hits": {
+            "mean": 1.0769230769230769,
+            "stdev": 0.8623164985025763
+          },
+          "endpoint_mass_capture": {
+            "mean": 0.061858987163637455,
+            "stdev": 0.004631515196149679
+          },
+          "unique_expensive_locations": {
+            "mean": 21.307692307692307,
+            "stdev": 0.7510676161988108
+          },
+          "budget_used": {
+            "mean": 118.53846153846153,
+            "stdev": 1.1982893790305562
+          }
+        },
+        "budgeted_hierarchical": {
+          "endpoint_capture": {
+            "mean": 4.121710678147476,
+            "stdev": 1.7132015552343896
+          },
+          "endpoint_capture_per_cost": {
+            "mean": 0.03469039353046687,
+            "stdev": 0.014203457773115956
+          },
+          "endpoint_top_hits": {
+            "mean": 1.1538461538461537,
+            "stdev": 0.8006407690254357
+          },
+          "endpoint_mass_capture": {
+            "mean": 0.05179905224492519,
+            "stdev": 0.008476311047597853
+          },
+          "unique_expensive_locations": {
+            "mean": 19.692307692307693,
+            "stdev": 0.7510676161988108
+          },
+          "budget_used": {
+            "mean": 118.6923076923077,
+            "stdev": 1.2506408613597126
+          }
+        }
+      },
+      "best_controller": "safe_conformal",
+      "runs": [
+        {
+          "sample_id": "scan213",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.2019198996870424,
+          "endpoint_capture_per_cost": 0.026682665830725354,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.03895715163184246,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.37086370920036976,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan213",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 6.303927759065742,
+          "endpoint_capture_per_cost": 0.05387972443645933,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.0766986924345323,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.37086370920036976,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan213",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 5.231485286038637,
+          "endpoint_capture_per_cost": 0.04396206122721544,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.06365048843597863,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.37086370920036976,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan213",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 118.0,
+          "endpoint_capture": 4.338343487947433,
+          "endpoint_capture_per_cost": 0.03676562277921553,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.05278380171455993,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.37086370920036976,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan214",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.591189060783864,
+          "endpoint_capture_per_cost": 0.029926575506532202,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.05229947252188812,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.2841743125094428,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan214",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 5.005312950127275,
+          "endpoint_capture_per_cost": 0.042780452565190384,
+          "endpoint_top_hits": 4,
+          "endpoint_mass_capture": 0.07289374707593183,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.2841743125094428,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan214",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 117.0,
+          "endpoint_capture": 4.23091529603429,
+          "endpoint_capture_per_cost": 0.036161669196874274,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.061615981370549994,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.2841743125094428,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan214",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 118.0,
+          "endpoint_capture": 3.480657074658687,
+          "endpoint_capture_per_cost": 0.02949709385303972,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.050689764853119046,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.2841743125094428,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan215",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.877694574399293,
+          "endpoint_capture_per_cost": 0.03231412145332744,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.05280708343643069,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.3240724663551694,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan215",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 5.441052312988898,
+          "endpoint_capture_per_cost": 0.04650472062383673,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.07409714663215826,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.3240724663551694,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan215",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 4.121888701666638,
+          "endpoint_capture_per_cost": 0.03463772018207259,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.05613255928448422,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.3240724663551694,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan215",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.725586000118655,
+          "endpoint_capture_per_cost": 0.03104655000098879,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.050735643817007216,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.3240724663551694,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan220",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 2.8278704434569675,
+          "endpoint_capture_per_cost": 0.023565587028808063,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.03560628516765272,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.35056769320912085,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan220",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 5.351957715998955,
+          "endpoint_capture_per_cost": 0.04574322834187141,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.06738757536859484,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.35056769320912085,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan220",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 4.821183031425399,
+          "endpoint_capture_per_cost": 0.04051414312122184,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.060704484627141446,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.35056769320912085,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan220",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 117.0,
+          "endpoint_capture": 3.9674200485786497,
+          "endpoint_capture_per_cost": 0.03390957306477478,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.04995458330009724,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.35056769320912085,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan221",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 2.5252474531046176,
+          "endpoint_capture_per_cost": 0.021043728775871812,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.03786311153993316,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.2875613522638496,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan221",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 4.168480516560192,
+          "endpoint_capture_per_cost": 0.03562803860307856,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.06250145606780579,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.2875613522638496,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan221",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 3.990341777194368,
+          "endpoint_capture_per_cost": 0.033532283841969476,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.05983047546750902,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.2875613522638496,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan221",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 117.0,
+          "endpoint_capture": 3.6291362720038136,
+          "endpoint_capture_per_cost": 0.03101825873507533,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.0544146243139701,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.2875613522638496,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan222",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 8.755315887307123,
+          "endpoint_capture_per_cost": 0.07296096572755936,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.0643631554653719,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.6014408611474005,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan222",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 10.463890898697368,
+          "endpoint_capture_per_cost": 0.08943496494613135,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.07692344232398611,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.6014408611474005,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan222",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 117.0,
+          "endpoint_capture": 9.722973156877902,
+          "endpoint_capture_per_cost": 0.08310233467417011,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.0714767166526813,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.6014408611474005,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan222",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 9.543936065829216,
+          "endpoint_capture_per_cost": 0.0795328005485768,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.07016055715900267,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.6014408611474005,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan223",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 2.7238113070257617,
+          "endpoint_capture_per_cost": 0.022698427558548014,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.042400783455546286,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.28024532744615716,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan223",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 3.982785103165666,
+          "endpoint_capture_per_cost": 0.03404089831765526,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.061998864706124736,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.28024532744615716,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan223",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 118.0,
+          "endpoint_capture": 3.9008153715431777,
+          "endpoint_capture_per_cost": 0.03305775738595913,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.060722865582591656,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.28024532744615716,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan223",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 117.0,
+          "endpoint_capture": 3.1312677177163497,
+          "endpoint_capture_per_cost": 0.02676297194629359,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.04874353964893717,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.28024532744615716,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan224",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 2.6072147126446508,
+          "endpoint_capture_per_cost": 0.021726789272038756,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.03923062925145077,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.2905772835990102,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan224",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 4.090567454754902,
+          "endpoint_capture_per_cost": 0.03496211499790515,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.061550563698208216,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.2905772835990102,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan224",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 117.0,
+          "endpoint_capture": 3.6557207187795107,
+          "endpoint_capture_per_cost": 0.031245476228884708,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.05500744663250639,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.2905772835990102,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan224",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.0959959152836656,
+          "endpoint_capture_per_cost": 0.025799965960697214,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.046585295536821225,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.2905772835990102,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan225",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.7404187606804404,
+          "endpoint_capture_per_cost": 0.03117015633900367,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.0449974635723867,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.36709702764275787,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan225",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 5.8184981744191475,
+          "endpoint_capture_per_cost": 0.04973075362751408,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.0699968844134969,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.36709702764275787,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan225",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 120.0,
+          "endpoint_capture": 4.709370195329738,
+          "endpoint_capture_per_cost": 0.03924475162774781,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.056654007845550386,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.36709702764275787,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan225",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 4.482228555871023,
+          "endpoint_capture_per_cost": 0.03735190463225853,
+          "endpoint_top_hits": 3,
+          "endpoint_mass_capture": 0.053921480205929524,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.36709702764275787,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan226",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 2.896283107690464,
+          "endpoint_capture_per_cost": 0.0241356925640872,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.04464938199805939,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.28115305020468573,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan226",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 4.745192717668676,
+          "endpoint_capture_per_cost": 0.04055720271511689,
+          "endpoint_top_hits": 4,
+          "endpoint_mass_capture": 0.07315235231770774,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.28115305020468573,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan226",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.977982912911766,
+          "endpoint_capture_per_cost": 0.03314985760759805,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.06132497137062774,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.28115305020468573,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan226",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 119.0,
+          "endpoint_capture": 3.2097779073361172,
+          "endpoint_capture_per_cost": 0.026972923591059808,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.049482248310961215,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.28115305020468573,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan227",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.805157104498921,
+          "endpoint_capture_per_cost": 0.031709642537491006,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.05544485851232189,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.3027729938569077,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan227",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 5.420645809588584,
+          "endpoint_capture_per_cost": 0.046330306064859696,
+          "endpoint_top_hits": 4,
+          "endpoint_mass_capture": 0.07898410806815476,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.3027729938569077,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan227",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 119.0,
+          "endpoint_capture": 4.6168698006966356,
+          "endpoint_capture_per_cost": 0.03879722521593811,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.06727230593627367,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.3027729938569077,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan227",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 118.0,
+          "endpoint_capture": 4.486920575244271,
+          "endpoint_capture_per_cost": 0.038024750637663314,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.06537881869747518,
+          "unique_expensive_locations": 20,
+          "endpoint_threshold": 0.3027729938569077,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan228",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.116666711717652,
+          "endpoint_capture_per_cost": 0.025972222597647098,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.037043326903645646,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.3791670137150062,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan228",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 117.0,
+          "endpoint_capture": 5.009423421280104,
+          "endpoint_capture_per_cost": 0.04281558479726585,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.059539798944683836,
+          "unique_expensive_locations": 23,
+          "endpoint_threshold": 0.3791670137150062,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan228",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 117.0,
+          "endpoint_capture": 5.482062236103043,
+          "endpoint_capture_per_cost": 0.04685523278720549,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.06515737558802942,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.3791670137150062,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan228",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.616545348554515,
+          "endpoint_capture_per_cost": 0.03013787790462096,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.04298466406583824,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.3791670137150062,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan229",
+          "split": "test",
+          "controller": "myopic_scalar",
+          "budget_used": 120.0,
+          "endpoint_capture": 3.630307281049588,
+          "endpoint_capture_per_cost": 0.030252560675413234,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.04742783021262318,
+          "unique_expensive_locations": 21,
+          "endpoint_threshold": 0.3405521763089059,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan229",
+          "split": "test",
+          "controller": "safe_conformal",
+          "budget_used": 118.0,
+          "endpoint_capture": 3.5850436113833686,
+          "endpoint_capture_per_cost": 0.03038172552019804,
+          "endpoint_top_hits": 0,
+          "endpoint_mass_capture": 0.046836486980898435,
+          "unique_expensive_locations": 18,
+          "endpoint_threshold": 0.3405521763089059,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan229",
+          "split": "test",
+          "controller": "greedy_multimodal",
+          "budget_used": 120.0,
+          "endpoint_capture": 4.946043806041076,
+          "endpoint_capture_per_cost": 0.04121703171700897,
+          "endpoint_top_hits": 2,
+          "endpoint_mass_capture": 0.06461715433336301,
+          "unique_expensive_locations": 22,
+          "endpoint_threshold": 0.3405521763089059,
+          "endpoint_top_count": 205
+        },
+        {
+          "sample_id": "scan229",
+          "split": "test",
+          "controller": "budgeted_hierarchical",
+          "budget_used": 119.0,
+          "endpoint_capture": 2.8744238467747962,
+          "endpoint_capture_per_cost": 0.02415482224180501,
+          "endpoint_top_hits": 1,
+          "endpoint_mass_capture": 0.03755265756030861,
+          "unique_expensive_locations": 19,
+          "endpoint_threshold": 0.3405521763089059,
+          "endpoint_top_count": 205
+        }
+      ],
+      "pairwise_hierarchical_vs_myopic": {
+        "target": "budgeted_hierarchical",
+        "reference": "myopic_scalar",
+        "metric": "endpoint_capture_per_cost",
+        "num_samples": 13,
+        "target_mean": 0.03469039353046687,
+        "reference_mean": 0.030319933528234862,
+        "mean_delta": 0.004370460002232012,
+        "median_delta": 0.00416565530697386,
+        "bootstrap_ci95_mean_delta": [
+          0.0018053840113379143,
+          0.006825760070180114
+        ],
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "win_rate": 0.7692307692307693,
+        "win_rate_ci95": [
+          0.49743624053272495,
+          0.9182047128150143
+        ],
+        "sign_test_pvalue_two_sided": 0.09228515625
+      },
+      "pairwise_hierarchical_vs_greedy": {
+        "target": "budgeted_hierarchical",
+        "reference": "greedy_multimodal",
+        "metric": "endpoint_capture_per_cost",
+        "num_samples": 13,
+        "target_mean": 0.03469039353046687,
+        "reference_mean": 0.04119058037029739,
+        "mean_delta": -0.0065001868398305105,
+        "median_delta": -0.006176934016538245,
+        "bootstrap_ci95_mean_delta": [
+          -0.009307072289186947,
+          -0.004107780847367486
+        ],
+        "wins": 0,
+        "losses": 13,
+        "ties": 0,
+        "win_rate": 0.0,
+        "win_rate_ci95": [
+          0.0,
+          0.22809537235419838
+        ],
+        "sign_test_pvalue_two_sided": 0.000244140625
+      },
+      "pairwise_greedy_vs_myopic": {
+        "target": "greedy_multimodal",
+        "reference": "myopic_scalar",
+        "metric": "endpoint_capture_per_cost",
+        "num_samples": 13,
+        "target_mean": 0.04119058037029739,
+        "reference_mean": 0.030319933528234862,
+        "mean_delta": 0.010870646842062523,
+        "median_delta": 0.010141368946610746,
+        "bootstrap_ci95_mean_delta": [
+          0.008329095457164811,
+          0.013575156079111243
+        ],
+        "wins": 13,
+        "losses": 0,
+        "ties": 0,
+        "win_rate": 1.0,
+        "win_rate_ci95": [
+          0.7719046276458016,
+          0.9999999999999999
+        ],
+        "sign_test_pvalue_two_sided": 0.000244140625
+      },
+      "endpoint_index": 1
+    }
+  }
+}

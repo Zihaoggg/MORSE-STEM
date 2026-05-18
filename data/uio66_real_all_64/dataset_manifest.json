@@ -1,0 +1,902 @@
+{
+  "num_samples": 69,
+  "files": [
+    {
+      "sample_id": "scan213",
+      "output_file": "scan213.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan214",
+      "output_file": "scan214.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan215",
+      "output_file": "scan215.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan216",
+      "output_file": "scan216.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan217",
+      "output_file": "scan217.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan218",
+      "output_file": "scan218.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan219",
+      "output_file": "scan219.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan220",
+      "output_file": "scan220.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan221",
+      "output_file": "scan221.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan222",
+      "output_file": "scan222.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan223",
+      "output_file": "scan223.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan224",
+      "output_file": "scan224.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan225",
+      "output_file": "scan225.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan226",
+      "output_file": "scan226.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan227",
+      "output_file": "scan227.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan228",
+      "output_file": "scan228.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan229",
+      "output_file": "scan229.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan230",
+      "output_file": "scan230.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan231",
+      "output_file": "scan231.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan232",
+      "output_file": "scan232.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan234",
+      "output_file": "scan234.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan235",
+      "output_file": "scan235.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan236",
+      "output_file": "scan236.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan237",
+      "output_file": "scan237.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan238",
+      "output_file": "scan238.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan239",
+      "output_file": "scan239.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan240",
+      "output_file": "scan240.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan241",
+      "output_file": "scan241.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan242",
+      "output_file": "scan242.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan243",
+      "output_file": "scan243.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan244",
+      "output_file": "scan244.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan245",
+      "output_file": "scan245.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan246",
+      "output_file": "scan246.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan247",
+      "output_file": "scan247.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan248",
+      "output_file": "scan248.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan249",
+      "output_file": "scan249.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan250",
+      "output_file": "scan250.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan251",
+      "output_file": "scan251.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan252",
+      "output_file": "scan252.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan253",
+      "output_file": "scan253.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan254",
+      "output_file": "scan254.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan255",
+      "output_file": "scan255.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan256",
+      "output_file": "scan256.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan257",
+      "output_file": "scan257.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan258",
+      "output_file": "scan258.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan259",
+      "output_file": "scan259.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan260",
+      "output_file": "scan260.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan261",
+      "output_file": "scan261.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan262",
+      "output_file": "scan262.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan263",
+      "output_file": "scan263.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan264",
+      "output_file": "scan264.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan265",
+      "output_file": "scan265.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan266",
+      "output_file": "scan266.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan267",
+      "output_file": "scan267.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan268",
+      "output_file": "scan268.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan269",
+      "output_file": "scan269.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan271",
+      "output_file": "scan271.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan272",
+      "output_file": "scan272.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan273",
+      "output_file": "scan273.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan274",
+      "output_file": "scan274.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan275",
+      "output_file": "scan275.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan277",
+      "output_file": "scan277.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan278",
+      "output_file": "scan278.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan279",
+      "output_file": "scan279.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan280",
+      "output_file": "scan280.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan281",
+      "output_file": "scan281.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan282",
+      "output_file": "scan282.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan283",
+      "output_file": "scan283.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan284",
+      "output_file": "scan284.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    }
+  ]
+}

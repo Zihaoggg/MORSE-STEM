@@ -1,0 +1,19 @@
+{
+  "num_samples": 1,
+  "num_attached_scouts": 1,
+  "missing_scout": [],
+  "files": [
+    {
+      "sample_id": "scan213",
+      "source_file": "FOURD_240413_1515_15483_00213_centered.h5",
+      "archive_member": "FOURD_240413_1515_15483_00213_centered.h5",
+      "output_file": "scan213.npz",
+      "scout_file": "scan213.npz",
+      "split": "test",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

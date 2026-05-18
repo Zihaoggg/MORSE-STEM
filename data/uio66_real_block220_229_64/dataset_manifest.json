@@ -1,0 +1,135 @@
+{
+  "num_samples": 10,
+  "files": [
+    {
+      "sample_id": "scan220",
+      "output_file": "scan220.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan221",
+      "output_file": "scan221.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan222",
+      "output_file": "scan222.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan223",
+      "output_file": "scan223.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan224",
+      "output_file": "scan224.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan225",
+      "output_file": "scan225.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan226",
+      "output_file": "scan226.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan227",
+      "output_file": "scan227.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan228",
+      "output_file": "scan228.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    },
+    {
+      "sample_id": "scan229",
+      "output_file": "scan229.npz",
+      "original_size": [
+        512,
+        512
+      ],
+      "downsampled_size": [
+        64,
+        64
+      ],
+      "split": "test"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "config": {
+    "dataset": "data/uio66_real_triplet_64",
+    "split": "test",
+    "budget": 120.0,
+    "controllers": [
+      "myopic_scalar",
+      "safe_conformal",
+      "budgeted_hierarchical"
+    ],
+    "reward_source": "multimodal_discovery",
+    "target_quantile": 0.95
+  },
+  "num_samples": 3,
+  "best_controller": "budgeted_hierarchical",
+  "baseline_controller": "myopic_scalar",
+  "improvement_vs_baseline_percent": 520.2203884679114,
+  "target_quantile": 0.95,
+  "summary": {
+    "myopic_scalar": {
+      "reward": {
+        "mean": 3.521155792246335,
+        "stdev": 0.20008402500686293
+      },
+      "reward_per_cost": {
+        "mean": 0.02934296493538613,
+        "stdev": 0.0016673668750571908
+      },
+      "hotspot_hits": {
+        "mean": 18.0,
+        "stdev": 1.7320508075688772
+      },
+      "aligned_target_hits": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "aligned_target_mass_capture": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 120.0,
+        "stdev": 0.0
+      }
+    },
+    "safe_conformal": {
+      "reward": {
+        "mean": 2.4663592675363035,
+        "stdev": 0.04567832992066818
+      },
+      "reward_per_cost": {
+        "mean": 0.02107999373962653,
+        "stdev": 0.0003904130762450262
+      },
+      "hotspot_hits": {
+        "mean": 10.0,
+        "stdev": 1.0
+      },
+      "aligned_target_hits": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "aligned_target_mass_capture": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 117.0,
+        "stdev": 0.0
+      }
+    },
+    "budgeted_hierarchical": {
+      "reward": {
+        "mean": 21.838926133230586,
+        "stdev": 1.5324289107131426
+      },
+      "reward_per_cost": {
+        "mean": 0.18396453681664662,
+        "stdev": 0.011073012327660028
+      },
+      "hotspot_hits": {
+        "mean": 13.333333333333334,
+        "stdev": 1.1547005383792515
+      },
+      "aligned_target_hits": {
+        "mean": 14.666666666666666,
+        "stdev": 2.0816659994661326
+      },
+      "aligned_target_mass_capture": {
+        "mean": 0.03878917007206714,
+        "stdev": 0.004963192564635542
+      },
+      "budget_used": {
+        "mean": 118.66666666666667,
+        "stdev": 1.1547005383792515
+      }
+    }
+  },
+  "runs": [
+    {
+      "sample_id": "scan213",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.749348931702586,
+      "reward_per_cost": 0.031244574430854884,
+      "hotspot_hits": 19,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6999957875828746,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan213",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.515191139108181,
+      "reward_per_cost": 0.021497360163317786,
+      "hotspot_hits": 9,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6999957875828746,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan213",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 21.108270512091252,
+      "reward_per_cost": 0.178883648407553,
+      "hotspot_hits": 12,
+      "aligned_target_hits": 14,
+      "aligned_target_mass_capture": 0.03792632983299372,
+      "budget_used": 118.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6999957875828746,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan214",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.4383567526407623,
+      "reward_per_cost": 0.02865297293867302,
+      "hotspot_hits": 19,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7095789089052279,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan214",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.459208790430404,
+      "reward_per_cost": 0.021018878550687216,
+      "hotspot_hits": 11,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7095789089052279,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan214",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 20.808565891668767,
+      "reward_per_cost": 0.17634377874295565,
+      "hotspot_hits": 14,
+      "aligned_target_hits": 13,
+      "aligned_target_mass_capture": 0.0343139711443341,
+      "budget_used": 118.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7095789089052279,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan215",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.375761692395658,
+      "reward_per_cost": 0.028131347436630483,
+      "hotspot_hits": 16,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7220660690318556,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan215",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.4246778730703253,
+      "reward_per_cost": 0.020723742504874576,
+      "hotspot_hits": 10,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7220660690318556,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan215",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 23.599941995931744,
+      "reward_per_cost": 0.1966661832994312,
+      "hotspot_hits": 14,
+      "aligned_target_hits": 17,
+      "aligned_target_mass_capture": 0.0441272092388736,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7220660690318556,
+      "top_action_count": 410
+    }
+  ]
+}

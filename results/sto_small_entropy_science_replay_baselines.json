@@ -1,0 +1,133 @@
+{
+  "config": {
+    "dataset": "data/real_replay_sto/sto_small_entropy.npz",
+    "split": "test",
+    "budget": 120.0,
+    "controllers": [
+      "raster_budgeted",
+      "random",
+      "myopic_scalar",
+      "safe_conformal",
+      "budgeted_hierarchical"
+    ],
+    "reward_source": "science"
+  },
+  "num_samples": 1,
+  "best_controller": "raster_budgeted",
+  "baseline_controller": "myopic_scalar",
+  "improvement_vs_baseline_percent": 24.121238398822943,
+  "summary": {
+    "raster_budgeted": {
+      "reward": {
+        "mean": 16.274945967550124,
+        "stdev": 0.0
+      },
+      "hotspot_hits": {
+        "mean": 4.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 120.0,
+        "stdev": 0.0
+      }
+    },
+    "random": {
+      "reward": {
+        "mean": 13.812820881737776,
+        "stdev": 0.0
+      },
+      "hotspot_hits": {
+        "mean": 5.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 117.0,
+        "stdev": 0.0
+      }
+    },
+    "myopic_scalar": {
+      "reward": {
+        "mean": 13.112136309223661,
+        "stdev": 0.0
+      },
+      "hotspot_hits": {
+        "mean": 4.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 120.0,
+        "stdev": 0.0
+      }
+    },
+    "safe_conformal": {
+      "reward": {
+        "mean": 13.265548450442102,
+        "stdev": 0.0
+      },
+      "hotspot_hits": {
+        "mean": 3.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 117.0,
+        "stdev": 0.0
+      }
+    },
+    "budgeted_hierarchical": {
+      "reward": {
+        "mean": 7.380507764906476,
+        "stdev": 0.0
+      },
+      "hotspot_hits": {
+        "mean": 2.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 120.0,
+        "stdev": 0.0
+      }
+    }
+  },
+  "runs": [
+    {
+      "sample_id": "sto_small_entropy",
+      "split": "test",
+      "controller": "raster_budgeted",
+      "reward": 16.274945967550124,
+      "hotspot_hits": 4,
+      "budget_used": 120.0
+    },
+    {
+      "sample_id": "sto_small_entropy",
+      "split": "test",
+      "controller": "random",
+      "reward": 13.812820881737776,
+      "hotspot_hits": 5,
+      "budget_used": 117.0
+    },
+    {
+      "sample_id": "sto_small_entropy",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 13.112136309223661,
+      "hotspot_hits": 4,
+      "budget_used": 120.0
+    },
+    {
+      "sample_id": "sto_small_entropy",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 13.265548450442102,
+      "hotspot_hits": 3,
+      "budget_used": 117.0
+    },
+    {
+      "sample_id": "sto_small_entropy",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 7.380507764906476,
+      "hotspot_hits": 2,
+      "budget_used": 120.0
+    }
+  ]
+}

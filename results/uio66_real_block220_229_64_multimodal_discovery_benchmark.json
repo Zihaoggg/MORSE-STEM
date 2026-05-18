@@ -1,0 +1,521 @@
+{
+  "config": {
+    "dataset": "data/uio66_real_block220_229_64",
+    "split": "test",
+    "budget": 120.0,
+    "controllers": [
+      "myopic_scalar",
+      "safe_conformal",
+      "budgeted_hierarchical"
+    ],
+    "reward_source": "multimodal_discovery",
+    "target_quantile": 0.95
+  },
+  "num_samples": 10,
+  "best_controller": "budgeted_hierarchical",
+  "baseline_controller": "myopic_scalar",
+  "improvement_vs_baseline_percent": 376.16185015111034,
+  "target_quantile": 0.95,
+  "summary": {
+    "myopic_scalar": {
+      "reward": {
+        "mean": 3.5980827774227118,
+        "stdev": 0.10451680467397054
+      },
+      "reward_per_cost": {
+        "mean": 0.029984023145189265,
+        "stdev": 0.0008709733722830878
+      },
+      "hotspot_hits": {
+        "mean": 19.2,
+        "stdev": 0.7888106377466154
+      },
+      "aligned_target_hits": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "aligned_target_mass_capture": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 120.0,
+        "stdev": 0.0
+      }
+    },
+    "safe_conformal": {
+      "reward": {
+        "mean": 2.5363756650211804,
+        "stdev": 0.37433954543596865
+      },
+      "reward_per_cost": {
+        "mean": 0.02166208850804228,
+        "stdev": 0.003213496334361346
+      },
+      "hotspot_hits": {
+        "mean": 11.0,
+        "stdev": 2.788866755113585
+      },
+      "aligned_target_hits": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "aligned_target_mass_capture": {
+        "mean": 0.0,
+        "stdev": 0.0
+      },
+      "budget_used": {
+        "mean": 117.1,
+        "stdev": 0.31622776601683794
+      }
+    },
+    "budgeted_hierarchical": {
+      "reward": {
+        "mean": 17.13269752294444,
+        "stdev": 3.245032548524181
+      },
+      "reward_per_cost": {
+        "mean": 0.14424534229137742,
+        "stdev": 0.026646525941971092
+      },
+      "hotspot_hits": {
+        "mean": 13.2,
+        "stdev": 1.2292725943057183
+      },
+      "aligned_target_hits": {
+        "mean": 11.7,
+        "stdev": 3.093002855909879
+      },
+      "aligned_target_mass_capture": {
+        "mean": 0.030588041073508616,
+        "stdev": 0.007584471449491377
+      },
+      "budget_used": {
+        "mean": 118.7,
+        "stdev": 1.3374935098492586
+      }
+    }
+  },
+  "runs": [
+    {
+      "sample_id": "scan220",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.504001746378604,
+      "reward_per_cost": 0.029200014553155032,
+      "hotspot_hits": 20,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7135950903210362,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan220",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.360551891279022,
+      "reward_per_cost": 0.020175657190418993,
+      "hotspot_hits": 10,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7135950903210362,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan220",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 14.498394004136482,
+      "reward_per_cost": 0.12391789747125198,
+      "hotspot_hits": 13,
+      "aligned_target_hits": 10,
+      "aligned_target_mass_capture": 0.026535337369460534,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7135950903210362,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan221",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.643366383863164,
+      "reward_per_cost": 0.030361386532193033,
+      "hotspot_hits": 19,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.712263371651969,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan221",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 3.358814723954254,
+      "reward_per_cost": 0.02870781815345516,
+      "hotspot_hits": 18,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.712263371651969,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan221",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 15.480356615355277,
+      "reward_per_cost": 0.13231074030218185,
+      "hotspot_hits": 15,
+      "aligned_target_hits": 10,
+      "aligned_target_mass_capture": 0.026815372780672905,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.712263371651969,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan222",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.634985896112849,
+      "reward_per_cost": 0.030291549134273742,
+      "hotspot_hits": 19,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7092832105990147,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan222",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.40613415892674,
+      "reward_per_cost": 0.02056524922159607,
+      "hotspot_hits": 10,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7092832105990147,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan222",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 14.98802297739837,
+      "reward_per_cost": 0.12490019147831974,
+      "hotspot_hits": 13,
+      "aligned_target_hits": 9,
+      "aligned_target_mass_capture": 0.023930153786720938,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7092832105990147,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan223",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.578055592558056,
+      "reward_per_cost": 0.0298171299379838,
+      "hotspot_hits": 18,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7384211204369063,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan223",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.2571257937036546,
+      "reward_per_cost": 0.019291673450458586,
+      "hotspot_hits": 9,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7384211204369063,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan223",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 14.084923200998093,
+      "reward_per_cost": 0.12038395898288969,
+      "hotspot_hits": 12,
+      "aligned_target_hits": 9,
+      "aligned_target_mass_capture": 0.02286921880527196,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7384211204369063,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan224",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.4108672699849256,
+      "reward_per_cost": 0.028423893916541047,
+      "hotspot_hits": 18,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6587930631930976,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan224",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.37537581699347,
+      "reward_per_cost": 0.020302357410200596,
+      "hotspot_hits": 10,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6587930631930976,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan224",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 17.186488396171008,
+      "reward_per_cost": 0.1432207366347584,
+      "hotspot_hits": 12,
+      "aligned_target_hits": 13,
+      "aligned_target_mass_capture": 0.033166947497142225,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6587930631930976,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan225",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.6888121005501486,
+      "reward_per_cost": 0.030740100837917905,
+      "hotspot_hits": 20,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6990276824318719,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan225",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.2533579114746423,
+      "reward_per_cost": 0.019259469328843096,
+      "hotspot_hits": 9,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6990276824318719,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan225",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 13.798323734613257,
+      "reward_per_cost": 0.11498603112177715,
+      "hotspot_hits": 15,
+      "aligned_target_hits": 8,
+      "aligned_target_mass_capture": 0.021793504668051408,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6990276824318719,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan226",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.705651339018397,
+      "reward_per_cost": 0.03088042782515331,
+      "hotspot_hits": 20,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.685900697785535,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan226",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 3.052211278818209,
+      "reward_per_cost": 0.026087275887335122,
+      "hotspot_hits": 13,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.685900697785535,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan226",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 21.712181045713105,
+      "reward_per_cost": 0.18245530290515213,
+      "hotspot_hits": 14,
+      "aligned_target_hits": 15,
+      "aligned_target_mass_capture": 0.039747763742108984,
+      "budget_used": 119.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.685900697785535,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan227",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.464550935663066,
+      "reward_per_cost": 0.02887125779719222,
+      "hotspot_hits": 19,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6717312095673877,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan227",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.4614545650649933,
+      "reward_per_cost": 0.021038073205683704,
+      "hotspot_hits": 10,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6717312095673877,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan227",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 17.29810875042981,
+      "reward_per_cost": 0.14659414195279502,
+      "hotspot_hits": 12,
+      "aligned_target_hits": 11,
+      "aligned_target_mass_capture": 0.029872930721014893,
+      "budget_used": 118.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6717312095673877,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan228",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.6981886389403105,
+      "reward_per_cost": 0.03081823865783592,
+      "hotspot_hits": 20,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7091188778901402,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan228",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.5833852053211404,
+      "reward_per_cost": 0.022080215430095217,
+      "hotspot_hits": 12,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 117.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7091188778901402,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan228",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 23.007633472300366,
+      "reward_per_cost": 0.19173027893583638,
+      "hotspot_hits": 14,
+      "aligned_target_hits": 17,
+      "aligned_target_mass_capture": 0.043338996000951806,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.7091188778901402,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan229",
+      "split": "test",
+      "controller": "myopic_scalar",
+      "reward": 3.6523478711575943,
+      "reward_per_cost": 0.03043623225964662,
+      "hotspot_hits": 19,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 120.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6754899884427799,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan229",
+      "split": "test",
+      "controller": "safe_conformal",
+      "reward": 2.255345304675681,
+      "reward_per_cost": 0.019113095802336277,
+      "hotspot_hits": 9,
+      "aligned_target_hits": 0,
+      "aligned_target_mass_capture": 0.0,
+      "budget_used": 118.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6754899884427799,
+      "top_action_count": 410
+    },
+    {
+      "sample_id": "scan229",
+      "split": "test",
+      "controller": "budgeted_hierarchical",
+      "reward": 19.272543032328628,
+      "reward_per_cost": 0.16195414312881198,
+      "hotspot_hits": 12,
+      "aligned_target_hits": 15,
+      "aligned_target_mass_capture": 0.03781018536369049,
+      "budget_used": 119.0,
+      "target_quantile": 0.95,
+      "target_threshold": 0.6754899884427799,
+      "top_action_count": 410
+    }
+  ]
+}
